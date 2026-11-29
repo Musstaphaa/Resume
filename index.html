@@ -1,140 +1,576 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mostafa Mohamed - DevOps Engineer</title>
-    <style>
-        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; line-height: 1.6; margin: 0; padding: 0; background: #f4f6f9; color: #333; }
-        .container { max-width: 850px; margin: 40px auto; background: #fff; padding: 40px; border-radius: 8px; box-shadow: 0 4px 15px rgba(0,0,0,0.1); }
-        header { text-align: center; border-bottom: 3px solid #2c3e50; padding-bottom: 20px; margin-bottom: 30px; }
-        h1 { margin: 0; color: #2c3e50; font-size: 2.5em; text-transform: uppercase; letter-spacing: 1px; }
-        .subtitle { font-size: 1.2em; color: #7f8c8d; font-weight: bold; margin-top: 5px; }
-        .contact { margin-top: 15px; font-size: 0.95em; }
-        .contact a { color: #2980b9; text-decoration: none; margin: 0 10px; }
-        h2 { color: #2980b9; border-bottom: 2px solid #ecf0f1; padding-bottom: 5px; margin-top: 35px; text-transform: uppercase; font-size: 1.2em; letter-spacing: 1px; }
-        .job-title { font-weight: bold; font-size: 1.1em; color: #2c3e50; }
-        .date { font-style: italic; color: #7f8c8d; float: right; font-size: 0.9em; }
-        .company { font-weight: bold; color: #34495e; margin-bottom: 10px; }
-        ul { margin-top: 10px; padding-left: 20px; }
-        li { margin-bottom: 8px; }
-        .skills-category { margin-bottom: 15px; }
-        .skills-category strong { display: inline-block; width: 220px; color: #2c3e50; }
-        .skills { display: inline-block; }
-        .skill-tag { background: #ecf0f1; padding: 4px 8px; border-radius: 4px; font-size: 0.85em; font-weight: bold; color: #2c3e50; margin-right: 5px; margin-bottom: 5px; display: inline-block; }
-    </style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mostafa Mohamed Ahmed — IT Infrastructure &amp; Systems Administrator</title>
+  <style>
+    :root {
+      --primary: #1f3347;
+      --accent: #2471a3;
+      --text: #222a33;
+      --muted: #5a6774;
+      --border: #dce3ea;
+      --bg: #f4f6f9;
+      --surface: #ffffff;
+      --tag-bg: #eef3f8;
+      --tag-text: #1f3347;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+      padding: 32px 16px;
+      font-size: 14.5px;
+    }
+
+    .container {
+      max-width: 880px;
+      margin: 0 auto;
+      background: var(--surface);
+      border-radius: 10px;
+      box-shadow: 0 6px 24px rgba(18, 38, 63, 0.08);
+      padding: 44px 48px;
+      border-top: 5px solid var(--primary);
+    }
+
+    header {
+      text-align: center;
+      padding-bottom: 20px;
+      border-bottom: 2px solid var(--primary);
+      margin-bottom: 26px;
+    }
+
+    header h1 {
+      font-size: 2rem;
+      font-weight: 700;
+      letter-spacing: 0.6px;
+      color: var(--primary);
+      margin-bottom: 4px;
+    }
+
+    .role-title {
+      font-size: 1.12rem;
+      font-weight: 600;
+      color: var(--accent);
+      margin-bottom: 6px;
+    }
+
+    .stack-line {
+      font-size: 0.92rem;
+      color: var(--muted);
+      margin-bottom: 10px;
+    }
+
+    .contact-bar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 6px 14px;
+      font-size: 0.9rem;
+      color: var(--text);
+    }
+
+    .contact-bar a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    .contact-bar a:hover {
+      text-decoration: underline;
+    }
+
+    .sep {
+      color: #b0bcc8;
+    }
+
+    .actions {
+      margin-top: 14px;
+    }
+
+    .print-btn {
+      display: inline-block;
+      background: var(--primary);
+      color: #ffffff;
+      border: none;
+      border-radius: 5px;
+      padding: 7px 16px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.15s ease;
+    }
+
+    .print-btn:hover {
+      background: var(--accent);
+    }
+
+    section {
+      margin-bottom: 26px;
+    }
+
+    section:last-child {
+      margin-bottom: 0;
+    }
+
+    h2 {
+      font-size: 1.05rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.9px;
+      color: var(--accent);
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 6px;
+      margin-bottom: 14px;
+    }
+
+    .summary p {
+      color: var(--text);
+      text-align: left;
+    }
+
+    .skills-grid {
+      display: grid;
+      gap: 10px;
+    }
+
+    .skill-row {
+      display: grid;
+      grid-template-columns: 205px 1fr;
+      gap: 10px;
+      align-items: start;
+    }
+
+    .skill-category {
+      font-weight: 700;
+      color: var(--primary);
+      font-size: 0.92rem;
+      padding-top: 3px;
+    }
+
+    .skill-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .skill-tag {
+      background-color: var(--tag-bg);
+      color: var(--tag-text);
+      border: 1px solid #d9e4ee;
+      border-radius: 4px;
+      padding: 2px 9px;
+      font-size: 0.84rem;
+      font-weight: 500;
+    }
+
+    .entry {
+      margin-bottom: 20px;
+    }
+
+    .entry:last-child {
+      margin-bottom: 0;
+    }
+
+    .entry-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 6px;
+    }
+
+    .entry-title {
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--primary);
+    }
+
+    .entry-org {
+      font-weight: 500;
+      color: var(--muted);
+    }
+
+    .entry-date {
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--accent);
+      white-space: nowrap;
+    }
+
+    .sub-heading {
+      font-size: 0.92rem;
+      font-weight: 700;
+      color: var(--primary);
+      margin: 10px 0 4px;
+    }
+
+    ul {
+      padding-left: 20px;
+    }
+
+    li {
+      margin-bottom: 5px;
+    }
+
+    li:last-child {
+      margin-bottom: 0;
+    }
+
+    .project-tech {
+      font-size: 0.86rem;
+      font-weight: 500;
+      color: var(--muted);
+    }
+
+    .entry a,
+    li a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    .entry a:hover,
+    li a:hover {
+      text-decoration: underline;
+    }
+
+    .two-col-meta {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+      font-size: 0.94rem;
+    }
+
+    @media (max-width: 680px) {
+      .container {
+        padding: 28px 20px;
+      }
+
+      .skill-row {
+        grid-template-columns: 1fr;
+        gap: 4px;
+      }
+
+      .entry-header {
+        flex-direction: column;
+      }
+    }
+
+    @media print {
+      body {
+        background: #ffffff;
+        padding: 0;
+        font-size: 12px;
+        line-height: 1.42;
+      }
+
+      .container {
+        max-width: 100%;
+        box-shadow: none;
+        border-radius: 0;
+        border-top: none;
+        padding: 0;
+      }
+
+      .actions {
+        display: none;
+      }
+
+      section {
+        margin-bottom: 16px;
+      }
+
+      .entry {
+        page-break-inside: avoid;
+      }
+
+      a {
+        color: var(--primary);
+        text-decoration: none;
+      }
+    }
+  </style>
 </head>
 <body>
-    <div class="container">
-        <header>
-            <h1>Mostafa Mohamed Ahmed</h1>
-            <div class="subtitle">DevOps Engineer | IT Infrastructure & Cloud Automation</div>
-            <div class="contact">
-                Cairo, Egypt | +20 1115138686 | musstafa.muhammed@gmail.com <br>
-                <a href="https://linkedin.com/in/mostafa-muhamed" target="_blank">LinkedIn</a> | 
-                <a href="https://github.com/Musstaphaa" target="_blank">GitHub</a>
-            </div>
-        </header>
+  <main class="container">
+    <header>
+      <h1>MOSTAFA MOHAMED AHMED</h1>
+      <div class="role-title">IT Infrastructure &amp; Systems Administrator</div>
+      <div class="stack-line">Windows Server &bull; Linux &bull; VMware vSphere/vCenter &bull; FortiGate &bull; Microsoft Azure</div>
+      <div class="contact-bar">
+        <span>Cairo, Egypt</span>
+        <span class="sep">|</span>
+        <span>Open to Hybrid / On-site &amp; GCC Relocation</span>
+      </div>
+      <div class="contact-bar" style="margin-top: 4px;">
+        <a href="mailto:Musstafa.Muhammed@gmail.com">Musstafa.Muhammed@gmail.com</a>
+        <span class="sep">|</span>
+        <span>+20 111 513 8686</span>
+        <span class="sep">|</span>
+        <a href="https://www.linkedin.com/in/mostafa-muhamed" target="_blank" rel="noopener">linkedin.com/in/mostafa-muhamed</a>
+        <span class="sep">|</span>
+        <a href="https://github.com/Musstaphaa" target="_blank" rel="noopener">github.com/Musstaphaa</a>
+      </div>
+      <div class="actions">
+        <button class="print-btn" onclick="window.print()">Print / Save as PDF</button>
+      </div>
+    </header>
 
-        <div class="section">
-            <h2>Professional Summary</h2>
-            <p>IT Operations Engineer transitioning to DevOps with over 4 years of solid infrastructure experience and intensive practical hands-on training in building automated End-to-End CI/CD pipelines. Proficient in containerizing multi-tier Python applications using Docker, orchestrating scalable environments with Kubernetes (AWS EKS), and provisioning cloud infrastructure as code (IaC) using Terraform. Strong foundation in system administration, performance observability (Prometheus/Grafana), and troubleshooting complex deployments. Passionate about leveraging automation to bridge the gap between development and operations and driving efficient software delivery.</p>
+    <section class="summary">
+      <h2>Professional Summary</h2>
+      <p>
+        IT Infrastructure &amp; Systems Administrator with 5+ years of hands-on experience managing a production environment of ~40 VMs serving 600+ users across HQ and 50 branches. Skilled in Windows Server, Active Directory, Linux, VMware vSphere/vCenter, Veeam backup and disaster recovery, and multi-site VPN security. Proven in high-pressure incident recovery, including restoring a production ERP SQL Server VM within 2 hours of downtime. Currently finalizing Microsoft Azure Administrator (AZ-104) certification to advance into hybrid and cloud infrastructure roles.
+      </p>
+    </section>
+
+    <section>
+      <h2>Core Technical Skills</h2>
+      <div class="skills-grid">
+        <div class="skill-row">
+          <div class="skill-category">Systems Administration</div>
+          <div class="skill-tags">
+            <span class="skill-tag">Windows Server (2008–2019)</span>
+            <span class="skill-tag">Active Directory</span>
+            <span class="skill-tag">Group Policy (GPO)</span>
+            <span class="skill-tag">DNS</span>
+            <span class="skill-tag">DHCP</span>
+            <span class="skill-tag">WSUS</span>
+            <span class="skill-tag">SCCM</span>
+          </div>
         </div>
 
-        <div class="section">
-            <h2>Technical Skills</h2>
-            <div class="skills-category">
-                <strong>Cloud & IaC:</strong>
-                <div class="skills">
-                    <span class="skill-tag">AWS (EC2, EKS, VPC, S3, IAM, EBS)</span> <span class="skill-tag">Terraform</span>
-                </div>
-            </div>
-            <div class="skills-category">
-                <strong>Containers & Orchestration:</strong>
-                <div class="skills">
-                    <span class="skill-tag">Docker</span> <span class="skill-tag">Docker Compose</span> <span class="skill-tag">Kubernetes (K8s)</span> <span class="skill-tag">Helm</span>
-                </div>
-            </div>
-            <div class="skills-category">
-                <strong>CI/CD & Automation:</strong>
-                <div class="skills">
-                    <span class="skill-tag">Jenkins</span> <span class="skill-tag">GitHub Actions</span> <span class="skill-tag">Ansible</span> <span class="skill-tag">Git</span>
-                </div>
-            </div>
-            <div class="skills-category">
-                <strong>Monitoring & Observability:</strong>
-                <div class="skills">
-                    <span class="skill-tag">Prometheus</span> <span class="skill-tag">Grafana</span>
-                </div>
-            </div>
-            <div class="skills-category">
-                <strong>OS & Scripting:</strong>
-                <div class="skills">
-                    <span class="skill-tag">Linux (Ubuntu, CentOS, RHEL)</span> <span class="skill-tag">Bash</span> <span class="skill-tag">Python</span>
-                </div>
-            </div>
+        <div class="skill-row">
+          <div class="skill-category">Linux &amp; Scripting</div>
+          <div class="skill-tags">
+            <span class="skill-tag">Ubuntu</span>
+            <span class="skill-tag">CentOS</span>
+            <span class="skill-tag">Service Management</span>
+            <span class="skill-tag">Bash Scripting</span>
+            <span class="skill-tag">Cron Jobs</span>
+            <span class="skill-tag">Log Auditing</span>
+          </div>
         </div>
 
-        <div class="section">
-            <h2>Key Projects</h2>
-            <div class="job-title">End-to-End Automated CI/CD Pipeline for Multi-Tier Application</div>
-            <div class="date">May 2026</div>
-            <ul>
-                <li>Containerized a Python (Flask) web application and PostgreSQL database using Docker and Docker-Compose, implementing multi-stage builds and leveraging Docker caching to reduce build times.</li>
-                <li>Provisioned cloud infrastructure automatically by writing Terraform scripts to deploy an Amazon EKS (Kubernetes) cluster and VPC networking.</li>
-                <li>Designed and configured a complete Jenkins CI/CD pipeline to automatically fetch code from GitHub, build Docker images, and push them to DockerHub.</li>
-                <li>Deployed the application to Kubernetes (EKS) utilizing Deployments, Services, ConfigMaps, and Persistent Volumes to ensure zero-downtime updates and data persistence.</li>
-                <li>Deployed Prometheus and Grafana via Helm charts to monitor cluster health, CPU/Memory usage, and application logs.</li>
-                <li>Successfully troubleshot and resolved dependency conflicts and YAML indentation errors during the build process.</li>
-            </ul>
+        <div class="skill-row">
+          <div class="skill-category">Virtualization &amp; Hardware</div>
+          <div class="skill-tags">
+            <span class="skill-tag">VMware ESXi 8</span>
+            <span class="skill-tag">VMware vCenter 8</span>
+            <span class="skill-tag">vMotion</span>
+            <span class="skill-tag">KVM</span>
+            <span class="skill-tag">HPE ProLiant Servers</span>
+            <span class="skill-tag">VM Provisioning &amp; Lifecycle Management</span>
+          </div>
         </div>
 
-        <div class="section">
-            <h2>Professional Experience</h2>
-            
-            <div style="margin-bottom: 25px;">
-                <div>
-                    <span class="job-title">IT Operations Engineer</span>
-                    <span class="date">Aug 2021 – Present</span>
-                </div>
-                <div class="company">Kanawat for Trading & Distribution | Cairo, Egypt</div>
-                <ul>
-                    <li>Lead daily IT operations across HQ and distributed branches ensuring system uptime, performance, security, and incident response for the full organization.</li>
-                    <li>Administer enterprise Windows Server infrastructure and manage VMware ESXi/vCenter virtualization environments hosting all business-critical systems.</li>
-                    <li>Own Veeam backup and disaster recovery operations with QNAP SAN/NAS storage achieving zero data loss incidents across 4 years.</li>
-                    <li>Handle L2/L3 escalations and complex infrastructure incidents with average resolution time under 30 minutes.</li>
-                    <li><strong>Key Impact:</strong> Improved system uptime through proactive monitoring, reduced deployment time by standardizing system images, and reduced repeat incidents by 40% through rigorous SOPs and post-mortem reports.</li>
-                </ul>
-            </div>
-
-            <div>
-                <div>
-                    <span class="job-title">IT Specialist</span>
-                    <span class="date">Jan 2020 – Jul 2021</span>
-                </div>
-                <div class="company">Premier Securities | Cairo, Egypt</div>
-                <ul>
-                    <li>Delivered L1/L2 IT operations support across systems, networks, and endpoints for a financial services company.</li>
-                    <li>Deployed standardized system images to accelerate device rollout and reduce manual configuration errors.</li>
-                    <li>Resolved daily operational incidents, improving business continuity and reducing average user downtime.</li>
-                </ul>
-            </div>
+        <div class="skill-row">
+          <div class="skill-category">Cloud &amp; DevOps</div>
+          <div class="skill-tags">
+            <span class="skill-tag">Microsoft Azure (AZ-104 in progress)</span>
+            <span class="skill-tag">AWS</span>
+            <span class="skill-tag">Docker</span>
+            <span class="skill-tag">Terraform</span>
+            <span class="skill-tag">Ansible</span>
+            <span class="skill-tag">Git/GitHub</span>
+            <span class="skill-tag">GitHub Actions</span>
+            <span class="skill-tag">Jenkins</span>
+            <span class="skill-tag">Prometheus/Grafana</span>
+            <span class="skill-tag">Hybrid Infrastructure</span>
+          </div>
         </div>
 
-        <div class="section">
-            <h2>Education & Training</h2>
-            <div style="margin-bottom: 10px;">
-                <span class="job-title">BSc in Information Systems & Administration</span>
-                <span class="date">2019</span>
-                <br>Cairo Higher Institute, Cairo, Egypt
-            </div>
-            <ul>
-                <li><strong>AWS Certified Cloud Practitioner</strong> (In progress - Target: 2026)</li>
-                <li><strong>Forward Program</strong> - McKinsey & Company (Dec 2025)</li>
-                <li><strong>Google IT Support Specialization</strong> - Google (May 2025)</li>
-                <li><strong>Network & System Administration:</strong> Core concepts of CCNA (routing/switching) and MCSA (Windows Server/AD infrastructures).</li>
-            </ul>
+        <div class="skill-row">
+          <div class="skill-category">Backup &amp; Storage</div>
+          <div class="skill-tags">
+            <span class="skill-tag">Veeam Backup &amp; Replication</span>
+            <span class="skill-tag">QNAP SAN/NAS</span>
+            <span class="skill-tag">Hardware RAID (RAID 6)</span>
+            <span class="skill-tag">Disaster Recovery (DR) Planning</span>
+            <span class="skill-tag">Restore Verification</span>
+          </div>
         </div>
-    </div>
+
+        <div class="skill-row">
+          <div class="skill-category">Networking &amp; Security</div>
+          <div class="skill-tags">
+            <span class="skill-tag">FortiGate &amp; Sophos Firewalls</span>
+            <span class="skill-tag">Aruba Managed Switches</span>
+            <span class="skill-tag">Ubiquiti NanoStation M5</span>
+            <span class="skill-tag">Site-to-Site &amp; Remote-Access VPN (SSL/IPsec)</span>
+            <span class="skill-tag">TCP/IP</span>
+            <span class="skill-tag">VLANs</span>
+            <span class="skill-tag">Routing</span>
+            <span class="skill-tag">Kaspersky Endpoint Security</span>
+            <span class="skill-tag">Patch Management</span>
+            <span class="skill-tag">RBAC</span>
+          </div>
+        </div>
+
+        <div class="skill-row">
+          <div class="skill-category">Enterprise Services</div>
+          <div class="skill-tags">
+            <span class="skill-tag">Grandstream VoIP</span>
+            <span class="skill-tag">Odoo 19 Enterprise</span>
+            <span class="skill-tag">Meta Graph API</span>
+            <span class="skill-tag">Webhooks</span>
+            <span class="skill-tag">Nginx</span>
+            <span class="skill-tag">Apache</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Professional Experience</h2>
+
+      <div class="entry">
+        <div class="entry-header">
+          <div class="entry-title">
+            Systems &amp; Information Specialist <span class="entry-org">| Kanawat for Trading &amp; Distribution, Cairo, Egypt</span>
+          </div>
+          <div class="entry-date">Aug 2021 – Oct 2026</div>
+        </div>
+
+        <div class="sub-heading">Systems &amp; Server Administration</div>
+        <ul>
+          <li>Administered a production environment of 6 physical servers hosting ~40 VMs on VMware ESXi and KVM, supporting 600+ users across HQ and 50 nationwide branches.</li>
+          <li>Managed Windows Server 2008–2019 infrastructure (Active Directory, DNS, DHCP, Group Policy, WSUS, SCCM) alongside Linux servers (Ubuntu, CentOS) for service configuration, permissions, and performance tuning.</li>
+          <li>Handled VM provisioning, snapshots, resource allocation, and lifecycle management for ERP and business-critical workloads.</li>
+        </ul>
+
+        <div class="sub-heading">Backup, Storage &amp; Disaster Recovery</div>
+        <ul>
+          <li>Restored the production ERP SQL Server VM from Veeam backup following a critical server crash, resuming business operations within 2 hours of downtime.</li>
+          <li>Maintained Veeam Backup &amp; Replication and QNAP SAN/NAS storage arrays with scheduled retention policies and periodic restore testing to validate DR readiness.</li>
+        </ul>
+
+        <div class="sub-heading">Networking &amp; Security</div>
+        <ul>
+          <li>Maintained site-to-site VPN connectivity linking HQ and 50 remote branches, managing VLAN segmentation, inter-VLAN routing, and Sophos firewall policies.</li>
+          <li>Enforced endpoint protection via Kaspersky Administration Kit and executed patch management cycles across all servers and workstations.</li>
+          <li>Resolved L2/L3 escalations across Active Directory, VPN connectivity, and ERP server availability while maintaining technical runbooks to reduce repeat incidents.</li>
+        </ul>
+
+        <div class="sub-heading">Services &amp; API Integration</div>
+        <ul>
+          <li>Built a real-time, event-driven bi-directional integration between Meta Graph API and Odoo 19 Enterprise using secure webhooks, syncing 4 Facebook and 3 Instagram business channels.</li>
+          <li>Resolved API token authentication failures and enforced RBAC least-privilege access policies on customer data.</li>
+          <li>Deployed and maintained Grandstream VoIP PBX telephony across HQ and branch locations.</li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="entry-header">
+          <div class="entry-title">
+            IT Specialist <span class="entry-org">| Premier Securities, Cairo, Egypt</span>
+          </div>
+          <div class="entry-date">Aug 2020 – Jul 2021</div>
+        </div>
+        <ul>
+          <li>Provided L1/L2 technical support for 30+ endpoints, network devices, and user workstations while consistently meeting SLA targets.</li>
+          <li>Administered Active Directory user accounts, security groups, Group Policy objects, and NTFS access-control permissions.</li>
+          <li>Standardized the OS deployment workflow using golden system images, reducing device rollout time and post-deployment incidents.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Selected Infrastructure &amp; Cloud Projects</h2>
+
+      <div class="entry">
+        <div class="entry-header">
+          <div class="entry-title">
+            Bare-Metal Virtualization, vCenter 8 &amp; Backup Deployment
+            <span class="project-tech">| HPE ProLiant, RAID 6, ESXi 8, vCenter 8, Veeam, QNAP</span>
+          </div>
+        </div>
+        <ul>
+          <li>Provisioned an HPE ProLiant server from bare metal with RAID 6 fault-tolerant storage and deployed VMware ESXi 8.</li>
+          <li>Deployed vCenter Server 8 to centralize 5 ESXi hosts (~30 VMs), rebalancing workloads via vMotion without new hardware.</li>
+          <li>Configured Veeam Backup &amp; Replication with automated jobs and retention policies writing to a dedicated QNAP NAS repository.</li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="entry-header">
+          <div class="entry-title">
+            FortiGate Remote-Access VPN &amp; Policy Hardening
+            <span class="project-tech">| FortiGate Firewall, SSL/IPsec VPN</span>
+          </div>
+        </div>
+        <ul>
+          <li>Configured client-to-site remote-access VPN on FortiGate with granular firewall policies, enforcing least-privilege access per user group to specific VMs and ports.</li>
+          <li>Reorganized firewall rules and address objects to streamline policy management and reduce misconfiguration risks.</li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="entry-header">
+          <div class="entry-title">
+            Point-to-Point Wireless Link &amp; VLAN Segmentation
+            <span class="project-tech">| Ubiquiti NanoStation M5, Aruba Managed Switches</span>
+          </div>
+        </div>
+        <ul>
+          <li>Installed and aligned a 350 m point-to-point wireless bridge between two buildings using Ubiquiti NanoStation M5 to extend network connectivity to a new facility.</li>
+          <li>Configured VLAN segmentation separating management, data, and voice traffic across the wireless link and managed switches.</li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="entry-header">
+          <div class="entry-title">
+            Cloud Infrastructure &amp; CI/CD Automation Lab
+            <span class="project-tech">| AWS, Terraform, Docker, Jenkins, GitHub Actions, Prometheus/Grafana</span>
+          </div>
+        </div>
+        <ul>
+          <li>Provisioned AWS networking and compute infrastructure using Terraform (VPCs, subnets, IAM roles, security groups, and an EKS cluster).</li>
+          <li>Containerized a Python Flask application with Docker, built CI/CD workflows via Jenkins and GitHub Actions, and deployed Prometheus/Grafana for observability.</li>
+          <li>Troubleshot IAM trust policies, container runtime permissions, and Kubernetes resource constraints (<a href="https://github.com/Musstaphaa/DevOps-journey" target="_blank" rel="noopener">github.com/Musstaphaa/DevOps-journey</a>).</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Education</h2>
+      <div class="entry-header">
+        <div class="entry-title">
+          BSc in Management Information Systems <span class="entry-org">| Cairo Higher Institute, Egypt</span>
+        </div>
+        <div class="entry-date">2019</div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Certifications &amp; Technical Training</h2>
+      <ul>
+        <li><strong>Microsoft Certified: Azure Administrator Associate (AZ-104)</strong> — Exam Preparation</li>
+        <li><strong>Google IT Support Professional Certificate</strong></li>
+        <li><strong>Cisco Networking &amp; Cybersecurity Training</strong> (CCNA 200-301 &amp; Security Fundamentals)</li>
+        <li><strong>McKinsey Forward Program</strong> — Communicating for Impact &amp; Problem Solving</li>
+        <li><strong>Self-Study Curriculum:</strong> Windows Server Administration (MCSA-aligned), Sophos Firewall Administration, CompTIA Security+</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Languages</h2>
+      <div class="two-col-meta">
+        <span><strong>Arabic:</strong> Native &nbsp;|&nbsp; <strong>English:</strong> Upper-Intermediate (Working Proficiency)</span>
+      </div>
+    </section>
+  </main>
 </body>
 </html>
