@@ -415,22 +415,29 @@
           </div>
         </div>
 
-        <div class="skill-row">
-          <div class="skill-category">Enterprise Services</div>
-          <div class="skill-tags">
-            <span class="skill-tag">Grandstream VoIP</span>
-            <span class="skill-tag">Odoo 19 Enterprise</span>
-            <span class="skill-tag">Meta Graph API</span>
-            <span class="skill-tag">Webhooks</span>
-            <span class="skill-tag">Nginx</span>
-            <span class="skill-tag">Apache</span>
-          </div>
-        </div>
       </div>
     </section>
 
     <section>
       <h2>Professional Experience</h2>
+
+      <div class="entry">
+        <div class="entry-header">
+          <div class="entry-title">
+            Network and Operating Systems Engineer <span class="entry-org">| OMMAT, Giza, Egypt</span>
+          </div>
+          <div class="entry-date">Oct 2026 – Present</div>
+        </div>
+        <ul>
+          <li>Administer VMware servers hosting ~40 VMs; run Veeam backups for 20 VMs with periodic restore tests.</li>
+          <li>Manage Kaspersky EDR endpoint protection across ~320 devices.</li>
+          <li>Administer IP CCTV systems (DVR/NVR) covering ~50 cameras at HQ and ~150 across other sites and branches, and provide basic support for Avaya IP Office telephony.</li>
+          <li>Deployed vCenter Server 8 to centralize 5 ESXi hosts (~30 VMs, ~6 per host) and rebalanced workloads with vMotion without new hardware.</li>
+          <li>Provisioned an HPE ProLiant server from bare metal (RAID 6, ESXi 8) with Veeam jobs writing to a QNAP NAS repository.</li>
+          <li>Configured a FortiGate client-to-site VPN with per-group least-privilege policies and reorganized firewall rules.</li>
+          <li>Installed a 350 m Ubiquiti NanoStation M5 wireless bridge between two buildings with VLAN 1/2/3 (management/data/voice) separation.</li>
+        </ul>
+      </div>
 
       <div class="entry">
         <div class="entry-header">
@@ -460,12 +467,6 @@
           <li>Resolved L2/L3 escalations across Active Directory, VPN connectivity, and ERP server availability while maintaining technical runbooks to reduce repeat incidents.</li>
         </ul>
 
-        <div class="sub-heading">Services &amp; API Integration</div>
-        <ul>
-          <li>Built a real-time, event-driven bi-directional integration between Meta Graph API and Odoo 19 Enterprise using secure webhooks, syncing 4 Facebook and 3 Instagram business channels.</li>
-          <li>Resolved API token authentication failures and enforced RBAC least-privilege access policies on customer data.</li>
-          <li>Deployed and maintained Grandstream VoIP PBX telephony across HQ and branch locations.</li>
-        </ul>
       </div>
 
       <div class="entry">
@@ -473,70 +474,12 @@
           <div class="entry-title">
             IT Specialist <span class="entry-org">| Premier Securities, Cairo, Egypt</span>
           </div>
-          <div class="entry-date">Aug 2020 – Jul 2021</div>
+          <div class="entry-date">Jan 2021 – Jul 2021</div>
         </div>
         <ul>
           <li>Provided L1/L2 technical support for 30+ endpoints, network devices, and user workstations while consistently meeting SLA targets.</li>
           <li>Administered Active Directory user accounts, security groups, Group Policy objects, and NTFS access-control permissions.</li>
           <li>Standardized the OS deployment workflow using golden system images, reducing device rollout time and post-deployment incidents.</li>
-        </ul>
-      </div>
-    </section>
-
-    <section>
-      <h2>Selected Infrastructure &amp; Cloud Projects</h2>
-
-      <div class="entry">
-        <div class="entry-header">
-          <div class="entry-title">
-            Bare-Metal Virtualization, vCenter 8 &amp; Backup Deployment
-            <span class="project-tech">| HPE ProLiant, RAID 6, ESXi 8, vCenter 8, Veeam, QNAP</span>
-          </div>
-        </div>
-        <ul>
-          <li>Provisioned an HPE ProLiant server from bare metal with RAID 6 fault-tolerant storage and deployed VMware ESXi 8.</li>
-          <li>Deployed vCenter Server 8 to centralize 5 ESXi hosts (~30 VMs), rebalancing workloads via vMotion without new hardware.</li>
-          <li>Configured Veeam Backup &amp; Replication with automated jobs and retention policies writing to a dedicated QNAP NAS repository.</li>
-        </ul>
-      </div>
-
-      <div class="entry">
-        <div class="entry-header">
-          <div class="entry-title">
-            FortiGate Remote-Access VPN &amp; Policy Hardening
-            <span class="project-tech">| FortiGate Firewall, SSL/IPsec VPN</span>
-          </div>
-        </div>
-        <ul>
-          <li>Configured client-to-site remote-access VPN on FortiGate with granular firewall policies, enforcing least-privilege access per user group to specific VMs and ports.</li>
-          <li>Reorganized firewall rules and address objects to streamline policy management and reduce misconfiguration risks.</li>
-        </ul>
-      </div>
-
-      <div class="entry">
-        <div class="entry-header">
-          <div class="entry-title">
-            Point-to-Point Wireless Link &amp; VLAN Segmentation
-            <span class="project-tech">| Ubiquiti NanoStation M5</span>
-          </div>
-        </div>
-        <ul>
-          <li>Installed and aligned a 350 m point-to-point wireless bridge between two buildings using Ubiquiti NanoStation M5 to extend network connectivity to a new facility.</li>
-          <li>Configured VLAN segmentation separating management, data, and voice traffic across the wireless link (VLAN 1 management, VLAN 2 data, VLAN 3 voice).</li>
-        </ul>
-      </div>
-
-      <div class="entry">
-        <div class="entry-header">
-          <div class="entry-title">
-            Cloud Infrastructure &amp; CI/CD Automation Lab
-            <span class="project-tech">| AWS, Terraform, Docker, Jenkins, GitHub Actions, Prometheus/Grafana</span>
-          </div>
-        </div>
-        <ul>
-          <li>Provisioned AWS networking and compute infrastructure using Terraform (VPCs, subnets, IAM roles, security groups, and an EKS cluster).</li>
-          <li>Containerized a Python Flask application with Docker, built CI/CD workflows via Jenkins and GitHub Actions, and deployed Prometheus/Grafana for observability.</li>
-          <li>Troubleshot IAM trust policies, container runtime permissions, and Kubernetes resource constraints (<a href="https://github.com/Musstaphaa/DevOps-journey" target="_blank" rel="noopener">github.com/Musstaphaa/DevOps-journey</a>).</li>
         </ul>
       </div>
     </section>
